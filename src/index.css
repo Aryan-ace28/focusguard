@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --bg: #0a0b0e;
+  --bg2: #111318;
+  --bg3: #181b22;
+  --accent: #4fffb0;
+  --warn: #ffb84f;
+  --danger: #ff5f6d;
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+body {
+  background: var(--bg);
+  color: #e8eaf0;
+  font-family: var(--font-mono);
+  margin: 0;
+}
