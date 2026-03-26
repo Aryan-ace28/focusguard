@@ -1,5 +1,6 @@
 import VideoPanel from './components/VideoPanel'
 import ScorePanel from './components/ScorePanel'
+import SessionReport from './components/SessionReport'
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
       height: '100vh', background: 'var(--bg)',
       fontFamily: 'var(--font-mono)',
     }}>
+
       <header style={{
         display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         padding: '16px 24px', flexShrink: 0,
@@ -18,17 +20,19 @@ export default function App() {
           <div style={{
             width: 30, height: 30, borderRadius: 8,
             background: 'var(--accent)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 16,
+            display: 'flex', alignItems: 'center',
+            justifyContent: 'center', fontSize: 16,
           }}>
             👁️
           </div>
           <span style={{
-            fontFamily: 'var(--font-display)', fontWeight: 800,
-            fontSize: 18, letterSpacing: '-0.5px',
+            fontFamily: 'var(--font-display)',
+            fontWeight: 800, fontSize: 18, letterSpacing: '-0.5px',
           }}>
             Focus<span style={{ color: 'var(--accent)' }}>Guard</span>
           </span>
         </div>
+
         <div style={{
           display: 'flex', alignItems: 'center', gap: 6,
           padding: '5px 14px', borderRadius: 20,
@@ -52,6 +56,10 @@ export default function App() {
         <VideoPanel />
         <ScorePanel />
       </div>
+
+      {/* Session report renders on top of everything when session stops */}
+      <SessionReport />
+
     </div>
   )
 }
